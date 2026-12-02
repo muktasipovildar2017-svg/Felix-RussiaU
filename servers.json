@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Samara",
+    "color": "FF0000",
+    "status": 0,
+    "recommend": true,
+    "new": false,
+    "online": 1,
+    "maxonline": 1000,
+    "id": 1,
+    "ip": "188.127.241.74",
+    "port": 1133
+  }
+]
